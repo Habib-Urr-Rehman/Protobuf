@@ -1,0 +1,6 @@
+protobuf
+pydantic
+kafka-python
+grpcio-tools
+
+#  python -m grpc_tools.protoc -I=proto --python_out=app proto/person.proto
